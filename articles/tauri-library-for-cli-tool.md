@@ -3,7 +3,7 @@ title: "Tauri ライブラリの意外な使い道 — headless な CLI を作�
 emoji: "💻"
 type: "tech"
 topics: ["rust", "tauri", "wry", "mermaid", "cli"]
-published: false
+published: true
 ---
 
 ## Tauri のエンジンは GUI 以外に使えるか？
