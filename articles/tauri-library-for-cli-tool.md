@@ -24,9 +24,8 @@ published: false
 pandoc input.md --output output.html --filter gazu
 ```
 
-既存の [raghur/mermaid-filter](https://github.com/raghur/mermaid-filter) は図ごとに Puppeteer + Chromium を起動するため、遅く、バイナリサイズも嵩みます。gazu は全図を 1 回のバッチで処理します。
+既存の [raghur/mermaid-filter](https://github.com/raghur/mermaid-filter) は図ごとに Puppeteer + Chromium を起動するため、遅く、バイナリサイズも嵩みます。gazu は全図を 1 回のバッチで処理します。そのため mermaid-filter に比べて、gazu は 11 倍高速で 86% 省メモリです。
 
-**mermaid-filter との比較 ([3 図](https://github.com/olibrauma/gazu/blob/main/util/bench/fixture.md), less is better):**
 
 ![Faster and less memory consumption](/images/tauri-library-for-cli-tool/perf.jpg)
 
