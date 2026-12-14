@@ -55,13 +55,13 @@ Harvest Data に保存して Lagoon でダッシュボード化したり、Funk 
 
 Diptera は、第一には入門者の入門障壁を下げることを目指しています。そのために上記の 3 つの手順にはコダワリを詰め込みました。
 
-### (1) QR コードのスキャンしかできない
+### (手順 1) QR コードのスキャンしかできない
 
 多機能な SORACOM に入門するとき、何から手を付けたものやら途方に暮れる人もいると思います。そこで Diptera は、できるだけ入門者を迷わせないよう、最初に使える機能をあえて絞りました。初回の起動時、画面の中央には [スキャン] ボタン、これ 1 つだけしか表示しません。
 
 ![QR コードから vSIM を登録する画面](/images/diptera-soracom-test-client/qr.ja.png)
 
-SORACOM Arc は vSIM を作成するとき、同時に WireGuard の構成を QR コードで表示できます。Diptera で最初にすることは、この QR コードをスキャンして SORACOM に接続することです。逆に言うと、それが済むまで Diptera では (ほぼ) 何もできません――が、する必要もないので、**迷わせない**の優先に振り切った体験設計にしました。
+SORACOM Arc は vSIM を作成するとき、同時に WireGuard の構成を QR コードで表示できます。Diptera で最初にすることは、この QR コードをスキャンして SORACOM に接続することです。逆に言うと、それが済むまで Diptera では (ほぼ) 何もできません――が、する必要もないので、**迷わせない**に振り切った体験設計にしました。
 
 ![](/images/diptera-soracom-test-client/qr-code-vsim-on-screen.png)
 
@@ -71,7 +71,7 @@ SORACOM Arc は vSIM を作成するとき、同時に WireGuard の構成を QR
 既存の Arc vSIM でも Diptera は使えます。その場合は、Diptera にお手元の WireGuard 構成を直接入力してください。あるいは構成を QR コードに変換して読み取っても良いです。
 :::
 
-### (2) 次のタスクが一目で分かるチュートリアル
+### (手順 2) 次のタスクが一目で分かるチュートリアル
 
 Arc の QR コードを読み取ると、ホーム画面右上の⚙️に数字のバッジが付きます。Diptera で SORACOM サービスを使い始める前に、SORACOM 側で必要な設定が 4 つあります。それを明示的に伝えるのが、このバッジです。⚙️ボタンを押して設定画面を開いてください。
 
@@ -84,7 +84,7 @@ Arc の QR コードを読み取ると、ホーム画面右上の⚙️に数字
 3. メタデータサービスの [読み取り専用] を無効にする
 4. Harvest Data を有効にする
 
-### (3) ワンボタンでさくっと送信、その場で確認
+### (手順 3) ワンボタンでさくっと送信、その場で確認
 
 IoT テストクライアントの Diptera は、送り方も本物のデバイスに近づけました。形式は JSON、CBOR、MessagePack から、プロトコルは UDP、TCP、HTTP から選べます。どれも vSIM のトンネルを通って `uni.soracom.io` に届きます。
 
@@ -97,7 +97,7 @@ IoT テストクライアントの Diptera は、送り方も本物のデバイ�
 :::message
 **上級者向けの補足**
 
-Harvest Data からの取得にはメタデータサービス `/v1/subscriber/data` ([`Subscriber:getDataFromSubscriber`](https://users.soracom.io/ja-jp/tools/api/reference/#/Subscriber/getDataFromSubscriber) 相当) を使用します。2 つ目の手順でメタデータサービスを有効化したのは、このためです。
+Harvest Data からの取得にはメタデータサービス `/v1/subscriber/data` ([`Subscriber:getDataFromSubscriber`](https://users.soracom.io/ja-jp/tools/api/reference/#/Subscriber/getDataFromSubscriber) 相当) を使用します。手順 2 でメタデータサービスを有効化したのは、このためです。
 :::
 
 ## 慣れた人の手にも馴染む、気の利いた機能群
