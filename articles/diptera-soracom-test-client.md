@@ -147,6 +147,6 @@ SORACOM の利用料金は、別にかかります。
 - できるだけ入門者に寄り添った仕様で、オンボーディングをスムーズに
 - SORACOM のコアな機能まで、Diptera で奥深くまで探索できる
 
-「あのサービス、どんな感じだろう？」と思ったその日に、手元の端末で試してみてください。
+気になっていた SORACOM サービスはありませんか？だったら、**Diptera**！今日から、今から、手元の端末で試してみてください。
 
 https://play.google.com/store/apps/details?id=com.olibrauma.diptera
