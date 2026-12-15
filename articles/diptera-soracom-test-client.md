@@ -61,7 +61,7 @@ Diptera は、第一には入門者の入門障壁を下げることを目指し
 
 ![QR スキャン。しか、できない](/images/diptera-soracom-test-client/qr.ja.png)
 
-SORACOM Arc は vSIM を作成するとき、同時に WireGuard の構成を QR コードで表示できます。Diptera で最初にすることは、この QR コードをスキャンして SORACOM に接続することです。逆に言うと、それが済むまで Diptera では (ほぼ) 何もできません――が、する必要もないので、**迷わせない**に振り切った体験設計にしました。
+SORACOM Arc は vSIM を作成するとき、同時に WireGuard の構成を QR コードで表示できます。Diptera で最初にすることは、この QR コードをスキャンして SORACOM に接続することです。逆に言うと、それが済むまで Diptera では (ほぼ) 何もできません――が、する必要もないので、**迷わせない**に振り切ったプログレッシブディスクロージャーを採用しました。
 
 ![](/images/diptera-soracom-test-client/qr-code-vsim-on-screen.png)
 
