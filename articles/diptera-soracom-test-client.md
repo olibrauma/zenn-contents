@@ -39,7 +39,7 @@ published: false
 
 ## 作ったもの: Diptera
 
-というわけで、作りました！Android 向けの IoT テストクライアント **[Diptera](https://diptera.olibrauma.com/ja/)** です。手元の Android 端末を、SORACOM に対応したテスト用の IoT デバイスにします。
+というわけで、作りました！Android 向けの IoT テストクライアント **[Diptera](https://diptera.olibrauma.com/ja/)** です。手元の Android 端末を、SORACOM に対応したテスト用の IoT デバイスにします。Diptera を使えば、ハードウェア一式 (SIM / RPi / ドングル / ...) が手元に届く前でも、その日のうちに SORACOM サービスの検証を始められます。
 
 ![ホーム画面](/images/diptera-soracom-test-client/home.ja.png)
 
@@ -49,11 +49,10 @@ Diptera の基本機能は、端末のセンサーの値を、設定した間隔
 2. SORACOM 側の設定を済ませる
 2. 記録ボタンをタップする
 
-Harvest Data にセンサーデータを保存して Lagoon でダッシュボード化したり、Funk で Lambda を呼び出したり。Android 端末が 1 台あれば、その日のうちに IoT システムの試作を始められます。SIM カード、ラズパイ、ドングルといったハードウェア一式が手元に届く前でも、SORACOM サービスのテストを始められます。
 
 ## 入門者目線を意識した 3 つの手順
 
-Diptera は、第一には入門者の入門障壁を下げることを目指しています。そのために上記の 3 つの手順にはコダワリを詰め込みました。
+Diptera は、第一には入門者の入門障壁を下げることを目指しています。そのため、上の 3 つの手順にはコダワリを詰め込みました。
 
 ### (手順 1) QR スキャン。しか、できない
 
@@ -61,7 +60,7 @@ Diptera は、第一には入門者の入門障壁を下げることを目指し
 
 ![QR スキャン。しか、できない](/images/diptera-soracom-test-client/qr.ja.png)
 
-SORACOM Arc は vSIM を作成するとき、同時に WireGuard の構成を QR コードで表示できます。Diptera で最初にすることは、この QR コードをスキャンして SORACOM に接続することです。逆に言うと、それが済むまで Diptera では (ほぼ) 何もできません――が、する必要もないので、**迷わせない**に振り切ったプログレッシブディスクロージャーを採用しました。
+SORACOM Arc は vSIM を作成するとき、同時に WireGuard の構成を QR コードで表示できます。Diptera で最初にすることは、この QR コードをスキャンして SORACOM に接続することです。逆に言うと、それが済むまで Diptera では (ほぼ) 何もできません――が、する必要もないので、迷わせにくい [progressive disclosure](https://ja.wikipedia.org/wiki/%E6%AE%B5%E9%9A%8E%E7%9A%84%E9%96%8B%E7%A4%BA) を採用しました。
 
 ![](/images/diptera-soracom-test-client/qr-code-vsim-on-screen.png)
 
@@ -86,15 +85,15 @@ Arc の QR コードを読み取ると、ホーム画面右上の⚙️に数字
 
 ### (手順 3) ワンボタン。さくっと送信、その場で確認
 
-手順 2 まで完了したら、満を持してデータを SORACOM に送りましょう。ホーム画面にデンと鎮座する赤い記録ボタンを押すと、Diptera が端末のセンサーの測定値を `uni.soracom.io` に送信します。
+手順 2 まで完了したら、いよいよデータを SORACOM に送りましょう。Diptera で端末のセンサーの測定値を `uni.soracom.io` に送信するには、ホーム画面の赤い記録ボタンを押すだけです。
 
-初期検証のクライマックスは、送ったデータが正しく届いたことを確認するときでしょう。Diptera のホーム画面には、この vSIM から Harvest Data に届いたデータが、新しい順に並びます。コンソールを開かなくても、送信と到達を Diptera だけで確認できて便利です。
+初期検証のクライマックスは、送ったデータが正しく届いたことを確認するときです。Diptera のホーム画面には、この vSIM から Harvest Data に届いたデータが、新しい順に並びます。コンソールを開かなくても、送信と到達を Diptera だけで確認できて便利です。
 
 ![さくっと送信、その場で確認。ワンボタン](/images/diptera-soracom-test-client/sending.ja.png)
 
 Diptera は IoT テストクライアントとして、あなたのユースケースに合わせたテストを提供します。形式は JSON、CBOR、MessagePack から、プロトコルは UDP、TCP、HTTP から選べます。ペイロードも、使うセンサーを ON/OFF して組み立てられます。
 
-Diptera は、送信の形式とプロトコルの設定に応じて、必要なバイナリパーサー (`@cbor` など) を提案します。ここは慣れていてもうっかり躓くところなので、Diptera でこだわったポイントです。
+Diptera は、送信の形式とプロトコルの設定に応じて、必要なバイナリパーサー (`@cbor` など) を提案します。ここは慣れていてもうっかりしがちなところなので、Diptera でこだわったポイントです。
 
 :::message
 **上級者向けの補足**
