@@ -3,7 +3,7 @@ title: "SORACOM を手軽に試すテストクライアントを作った"
 emoji: "🧪"
 type: "tech"
 topics: ["soracom", "iot", "android", "wireguard"]
-published: false
+published: true
 ---
 
 初めまして、Olibrauma です。この記事は [SORACOM Advent Calendar 2026](https://qiita.com/advent-calendar/2026/soracom) シリーズ 2 の 20 日目の記事です。ソラコムのアドカレには初参加ですが、よろしくお願いします！そして、この記事はちょっとだけ宣伝を含みます。
